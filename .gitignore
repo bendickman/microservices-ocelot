@@ -396,3 +396,6 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+# Ocelot merges Routes/*.json into this file at startup
+src/ApiGateway/ocelot.json
+src/ApiGateway/Routes/ocelot.json

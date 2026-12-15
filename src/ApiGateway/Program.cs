@@ -3,7 +3,7 @@ using JwtAuthenticationManager.Extensions;
 using MMLib.SwaggerForOcelot.DependencyInjection;
 using Ocelot.DependencyInjection;
 using Ocelot.Middleware;
-using Ocelot.Provider.Polly;
+using Ocelot.QualityOfService.Polly;
 
 var builder = WebApplication.CreateBuilder(args);
 
